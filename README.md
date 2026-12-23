@@ -27,11 +27,8 @@ I build practical **Python + FinTech tools**, **automated Excel workflows**, and
 | [**futures-exam-quiz-app**](https://github.com/xinyuan1210/futures-exam-quiz-app) | Offline/web quiz & mistake-book app for Taiwan Futures exam prep | HTML/CSS/JavaScript |
 | [**tw-etf-dca-analysis**](https://github.com/xinyuan1210/tw-etf-dca-analysis) | Taiwan ETF dollar-cost averaging backtest & financial ratio analysis notebook | Python, pandas, matplotlib |
 
-> Note: Earlier 2023 coursework and lab repositories have been kept separate/archived for clarity.
-
 ---
 
 ## 📫 Contact
 
-- Email: `twskyrotary@gmail.com`
-- Gumroad: *\[Add your Gumroad storefront link\]*
+- LinkedIn: [https://www.linkedin.com/in/shayne-c-979264458/](https://www.linkedin.com/in/shayne-c-979264458/)
